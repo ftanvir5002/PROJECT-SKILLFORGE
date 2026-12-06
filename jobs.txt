@@ -1,0 +1,4 @@
+c|Need a frontend developer for making a office software|A frontend developer needed for making a software. It's a company software where we need skilled interface designer and who can implement those.|20000|Web Development > Frontend Development|11/6/2026
+Client|Need a frontend developer|Need one who is skilled|20000|Web Development > Frontend Development|2/2/2027
+Client|Backend needed|Skillful backend worker needed|20000|Web Development > Backend Development|2/2/2027
+c|f|f|2222|Web Development > Frontend Development|2/2/2222

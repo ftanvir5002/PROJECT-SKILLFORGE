@@ -1,0 +1,4 @@
+f|Need a frontend developer for making a office software|c|I will do the work|accepted
+f|Need a frontend developer|Client|I will do it|accepted
+f|Backend needed|Client|I will do it|pending
+f|f|c|I will do it|pending
